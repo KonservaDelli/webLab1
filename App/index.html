@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>ChatApp Hrytsenko</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <div class="tabs">
+      <button id="registerTab" class="active">Реєстрація</button>
+      <button id="loginTab">Вхід</button>
+    </div>
+
+    <form id="registerForm">
+      <h2>Реєстрація</h2>
+      <input type="text" id="regUsername" placeholder="Логін" required>
+      <input type="password" id="regPassword" placeholder="Пароль" required>
+      <input type="password" id="regConfirmPassword" placeholder="Повторіть пароль" required>
+      <button type="submit">Зареєструватися</button>
+    </form>
+
+    <form id="loginForm" style="display:none;">
+      <h2>Вхід</h2>
+      <input type="text" id="loginUsername" placeholder="Логін" required>
+      <input type="password" id="loginPassword" placeholder="Пароль" required>
+      <button type="submit">Увійти</button>
+    </form>
+  </div>
+<script src="app.js"></script>
+</body>
+</html>
